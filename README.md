@@ -4,20 +4,20 @@
   <img src="assets/header-light.svg" width="100%" alt="Oscar, Fullstack &amp; AI Engineer in Daegu, South Korea. Frontend, Backend, Data, DevOps and AI / ML.">
 </picture>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/user-dark.svg"><img src="assets/icons/user-light.svg" height="24" align="center" alt=""></picture>&nbsp; About me</h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/user-dark.svg"><img src="assets/icons/user-light.svg" height="24" align="absmiddle" alt=""></picture>&nbsp; About me</h2>
 
 <table>
 <tr>
-<td width="210"><b><img src="assets/icons/pin.svg" height="28" align="center" alt="" />&nbsp; Based in</b></td>
+<td width="210"><b><img src="assets/icons/pin.svg" height="28" align="absmiddle" alt="" />&nbsp; Based in</b></td>
 <td width="636">Daegu, South Korea</td>
 </tr>
 <tr>
-<td width="210"><b><img src="assets/icons/code.svg" height="28" align="center" alt="" />&nbsp; Role</b></td>
+<td width="210"><b><img src="assets/icons/code.svg" height="28" align="absmiddle" alt="" />&nbsp; Role</b></td>
 <td width="636">Fullstack &amp; AI Engineer</td>
 </tr>
 <tr>
-<td width="210"><b><img src="assets/icons/heart.svg" height="28" align="center" alt="" />&nbsp; Beyond code</b></td>
-<td width="636"><img src="assets/icons/book.svg" height="28" align="center" alt="" />&nbsp; Reading &nbsp;&nbsp;&nbsp; <img src="assets/icons/walk.svg" height="28" align="center" alt="" />&nbsp; Walking &nbsp;&nbsp;&nbsp; <img src="assets/icons/film.svg" height="28" align="center" alt="" />&nbsp; Movies</td>
+<td width="210"><b><img src="assets/icons/heart.svg" height="28" align="absmiddle" alt="" />&nbsp; Beyond code</b></td>
+<td width="636"><img src="assets/icons/book.svg" height="28" align="absmiddle" alt="" />&nbsp; Reading &nbsp;&nbsp;&nbsp; <img src="assets/icons/walk.svg" height="28" align="absmiddle" alt="" />&nbsp; Walking &nbsp;&nbsp;&nbsp; <img src="assets/icons/film.svg" height="28" align="absmiddle" alt="" />&nbsp; Movies</td>
 </tr>
 </table>
 
@@ -26,23 +26,23 @@
   <img src="assets/divider-light.svg" width="100%" alt="">
 </picture>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/chat-dark.svg"><img src="assets/icons/chat-light.svg" height="24" align="center" alt=""></picture>&nbsp; Languages I speak</h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/chat-dark.svg"><img src="assets/icons/chat-light.svg" height="24" align="absmiddle" alt=""></picture>&nbsp; Languages I speak</h2>
 
 <table>
 <tr>
-<td width="210"><b><img src="assets/icons/lang-uz.svg" height="28" align="center" alt="" />&nbsp; Uzbek</b></td>
+<td width="210"><b><img src="assets/icons/lang-uz.svg" height="28" align="absmiddle" alt="" />&nbsp; Uzbek</b></td>
 <td width="636">Native</td>
 </tr>
 <tr>
-<td width="210"><b><img src="assets/icons/lang-en.svg" height="28" align="center" alt="" />&nbsp; English</b></td>
+<td width="210"><b><img src="assets/icons/lang-en.svg" height="28" align="absmiddle" alt="" />&nbsp; English</b></td>
 <td width="636">Fluent</td>
 </tr>
 <tr>
-<td width="210"><b><img src="assets/icons/lang-ru.svg" height="28" align="center" alt="" />&nbsp; Russian</b></td>
+<td width="210"><b><img src="assets/icons/lang-ru.svg" height="28" align="absmiddle" alt="" />&nbsp; Russian</b></td>
 <td width="636">Fluent</td>
 </tr>
 <tr>
-<td width="210"><b><img src="assets/icons/lang-ko.svg" height="28" align="center" alt="" />&nbsp; Korean</b></td>
+<td width="210"><b><img src="assets/icons/lang-ko.svg" height="28" align="absmiddle" alt="" />&nbsp; Korean</b></td>
 <td width="636">TOPIK 6</td>
 </tr>
 </table>
@@ -52,7 +52,7 @@
   <img src="assets/divider-light.svg" width="100%" alt="">
 </picture>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/layers-dark.svg"><img src="assets/icons/layers-light.svg" height="24" align="center" alt=""></picture>&nbsp; Skills</h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/layers-dark.svg"><img src="assets/icons/layers-light.svg" height="24" align="absmiddle" alt=""></picture>&nbsp; Skills</h2>
 
 <sub>Hover over an icon to see its name.</sub>
 
@@ -92,12 +92,12 @@
   <img src="assets/divider-light.svg" width="100%" alt="">
 </picture>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/folder-dark.svg"><img src="assets/icons/folder-light.svg" height="24" align="center" alt=""></picture>&nbsp; Projects</h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/folder-dark.svg"><img src="assets/icons/folder-light.svg" height="24" align="absmiddle" alt=""></picture>&nbsp; Projects</h2>
 
 <table>
 <tr>
 <td align="center" valign="top" width="282">
-<br><img src="assets/icons/building.svg" height="40" align="center" alt="" /><br><br>
+<br><img src="assets/icons/building.svg" height="40" align="absmiddle" alt="" /><br><br>
 <b>Nestar</b><br>
 <sub><b>Property platform backend</b></sub><br><br>
 <sub>Members, properties, articles,<br>comments, likes and follows,<br>with a separate batch app</sub><br><br>
@@ -105,7 +105,7 @@
 <a href="https://github.com/Oscar-1st/nestar"><img src="https://img.shields.io/badge/API-24292F?style=flat-square&logo=github&logoColor=white" alt="API" /></a><br><br>
 </td>
 <td align="center" valign="top" width="282">
-<br><img src="assets/icons/utensils.svg" height="40" align="center" alt="" /><br><br>
+<br><img src="assets/icons/utensils.svg" height="40" align="absmiddle" alt="" /><br><br>
 <b>Burak</b><br>
 <sub><b>Restaurant ordering app</b></sub><br><br>
 <sub>Menu, basket and orders<br>for customers, plus an<br>admin panel for the owner</sub><br><br>
@@ -113,7 +113,7 @@
 <a href="https://github.com/Oscar-1st/Burak"><img src="https://img.shields.io/badge/API-24292F?style=flat-square&logo=github&logoColor=white" alt="API" /></a> <a href="https://github.com/Oscar-1st/burak-react"><img src="https://img.shields.io/badge/Web-24292F?style=flat-square&logo=github&logoColor=white" alt="Web" /></a><br><br>
 </td>
 <td align="center" valign="top" width="282">
-<br><img src="assets/icons/bread.svg" height="40" align="center" alt="" /><br><br>
+<br><img src="assets/icons/bread.svg" height="40" align="absmiddle" alt="" /><br><br>
 <b>Le Petit Fournil</b><br>
 <sub><b>Bakery ordering platform</b></sub><br><br>
 <sub>Products, orders and members<br>with an admin panel.<br>React frontend in progress</sub><br><br>
@@ -128,7 +128,7 @@
   <img src="assets/divider-light.svg" width="100%" alt="">
 </picture>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mail-dark.svg"><img src="assets/icons/mail-light.svg" height="24" align="center" alt=""></picture>&nbsp; Contact</h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mail-dark.svg"><img src="assets/icons/mail-light.svg" height="24" align="absmiddle" alt=""></picture>&nbsp; Contact</h2>
 
 <p align="center">
   <a href="https://t.me/ogabek_the1st"><img src="https://img.shields.io/badge/Telegram-ogabek__the1st-229ED9?style=for-the-badge&logo=telegram&logoColor=white" height="32" alt="Telegram" /></a>
