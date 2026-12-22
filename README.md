@@ -16,7 +16,7 @@
 <td width="636">Fullstack &amp; AI Engineer</td>
 </tr>
 <tr>
-<td width="210"><b>Hobbies</b></td>
+<td width="210"><b>Beyond code</b></td>
 <td width="636">Reading &nbsp;·&nbsp; Walking &nbsp;·&nbsp; Movies</td>
 </tr>
 </table>
@@ -31,7 +31,7 @@
 <table>
 <tr>
 <td width="210"><b>Uzbek</b></td>
-<td width="636">Fluent</td>
+<td width="636">Native</td>
 </tr>
 <tr>
 <td width="210"><b>English</b></td>
