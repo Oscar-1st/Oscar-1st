@@ -1,5 +1,8 @@
 <!--HEADER-->
-![header](https://capsule-render.vercel.app/api?type=blur&color=gradient&customColorList=4&height=300&section=header&text=Hello,%20I'm%20Oscar&animation=fadeIn&fontSize=70)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Oscar, Fullstack &amp; AI Engineer in Daegu, South Korea. Frontend, Backend, Data, DevOps and AI / ML.">
+</picture>
 
 <p>Languages</p>
 
